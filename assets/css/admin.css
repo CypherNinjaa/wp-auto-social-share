@@ -1,0 +1,197 @@
+/* WP Auto Social Share - Admin Styles */
+
+.wpass-admin-wrap {
+    max-width: 900px;
+}
+
+.wpass-admin-wrap .nav-tab-wrapper {
+    margin-bottom: 20px;
+}
+
+/* Status Cards */
+.wpass-status-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.wpass-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.wpass-card h3 {
+    margin-top: 0;
+    font-size: 14px;
+    color: #1d2327;
+    border-bottom: 1px solid #f0f0f1;
+    padding-bottom: 10px;
+}
+
+/* Status Indicators */
+.wpass-status-indicator {
+    font-weight: 600;
+    padding: 4px 0;
+}
+
+.wpass-status-indicator.connected {
+    color: #00a32a;
+}
+
+.wpass-status-indicator.connected::before {
+    content: "\2713 ";
+}
+
+.wpass-status-indicator.disconnected {
+    color: #d63638;
+}
+
+.wpass-status-indicator.disconnected::before {
+    content: "\2717 ";
+}
+
+/* Badges */
+.wpass-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.wpass-badge.enabled {
+    background: #e6f4ea;
+    color: #137333;
+}
+
+.wpass-badge.disabled {
+    background: #fce8e6;
+    color: #c5221f;
+}
+
+/* Logs */
+.wpass-logs-section {
+    margin-top: 20px;
+}
+
+.wpass-logs-actions {
+    margin-bottom: 10px;
+}
+
+.wpass-log-viewer {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    background: #1d2327;
+    color: #d4d4d4;
+    padding: 15px;
+    border-radius: 4px;
+    resize: vertical;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Tab Content */
+.wpass-tab-content {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-top: none;
+    padding: 20px;
+    border-radius: 0 0 4px 4px;
+}
+
+/* Form Styling */
+.wpass-admin-wrap .form-table th {
+    width: 220px;
+    padding-left: 10px;
+}
+
+.wpass-admin-wrap .form-table td {
+    padding-left: 10px;
+}
+
+.wpass-admin-wrap .form-table input[type="text"],
+.wpass-admin-wrap .form-table input[type="password"] {
+    width: 100%;
+    max-width: 400px;
+}
+
+.wpass-admin-wrap .form-table textarea {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .wpass-status-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .wpass-admin-wrap .form-table th {
+        width: auto;
+    }
+}
+
+/* Developer Credits */
+.wpass-credits {
+    margin-top: 20px;
+    padding: 12px 16px;
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 13px;
+    color: #646970;
+}
+
+.wpass-credits a {
+    text-decoration: none;
+    color: #2271b1;
+}
+
+.wpass-credits a:hover {
+    color: #135e96;
+}
+
+/* Version number */
+.wpass-version-number {
+    font-size: 28px;
+    font-weight: 700;
+    color: #2271b1;
+    margin: 5px 0;
+}
+
+/* Log stats bar */
+.wpass-log-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 12px;
+    padding: 10px 14px;
+    background: #f0f0f1;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.wpass-stat {
+    white-space: nowrap;
+}
+
+.wpass-error-count {
+    color: #d63638;
+    font-weight: 700;
+}
+
+/* Updates section */
+.wpass-updates-section ol {
+    margin-left: 20px;
+}
+
+.wpass-updates-section ol li {
+    margin-bottom: 6px;
+}

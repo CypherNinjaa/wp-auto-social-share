@@ -1,0 +1,16 @@
+# Logs
+logs/*.log
+logs/*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# WordPress
+wp-config.php
